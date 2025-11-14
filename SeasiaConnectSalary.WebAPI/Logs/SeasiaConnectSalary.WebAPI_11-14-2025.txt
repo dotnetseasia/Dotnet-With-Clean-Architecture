@@ -1,0 +1,65 @@
+2025-11-14 11:01:11.297 +05:30 [ERR] Error API Url: POST /api/User/Login
+2025-11-14 11:01:11.306 +05:30 [ERR] Error API request: {"Email":"sdfsdf","Password":"stsdfsdfring"}
+2025-11-14 11:01:11.306 +05:30 [ERR] Error User login id: 
+2025-11-14 11:01:11.307 +05:30 [ERR] Error Message Multiple errors occurred. See error details.
+2025-11-14 11:01:11.307 +05:30 [ERR] Error inner message: 
+2025-11-14 11:01:11.338 +05:30 [ERR] Error inner strack trace:    at SeasiaConnectSalary.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.Application\Common\Behaviors\ValidatorBehavior.cs:line 32
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPostProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPreProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at SeasiaConnectSalary.WebAPI.Controllers.UserController.Login(CheckLoginDataRequest request, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.WebAPI\Controllers\UserController.cs:line 45
+2025-11-14 11:01:26.304 +05:30 [ERR] Error API Url: POST /api/User/Login
+2025-11-14 11:01:26.304 +05:30 [ERR] Error API request: {"Email":"sdfsdf","Password":"stsdfsdfring"}
+2025-11-14 11:01:26.304 +05:30 [ERR] Error User login id: 
+2025-11-14 11:01:26.304 +05:30 [ERR] Error Message Multiple errors occurred. See error details.
+2025-11-14 11:01:26.304 +05:30 [ERR] Error inner message: 
+2025-11-14 11:01:26.305 +05:30 [ERR] Error inner strack trace:    at SeasiaConnectSalary.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.Application\Common\Behaviors\ValidatorBehavior.cs:line 32
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPostProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPreProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at SeasiaConnectSalary.WebAPI.Controllers.UserController.Login(CheckLoginDataRequest request, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.WebAPI\Controllers\UserController.cs:line 45
+2025-11-14 11:01:51.392 +05:30 [ERR] Error API Url: POST /api/User/Login
+2025-11-14 11:01:51.392 +05:30 [ERR] Error API request: {"Email":"sdfsdf","Password":"stsdfsdfring"}
+2025-11-14 11:01:51.392 +05:30 [ERR] Error User login id: 
+2025-11-14 11:01:51.392 +05:30 [ERR] Error Message Multiple errors occurred. See error details.
+2025-11-14 11:01:51.392 +05:30 [ERR] Error inner message: 
+2025-11-14 11:01:51.393 +05:30 [ERR] Error inner strack trace:    at SeasiaConnectSalary.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.Application\Common\Behaviors\ValidatorBehavior.cs:line 32
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPostProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPreProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at SeasiaConnectSalary.WebAPI.Controllers.UserController.Login(CheckLoginDataRequest request, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.WebAPI\Controllers\UserController.cs:line 45
+2025-11-14 11:02:20.466 +05:30 [ERR] Error API Url: POST /api/User/Login
+2025-11-14 11:02:20.466 +05:30 [ERR] Error API request: {"Email":"sdfsdf","Password":"stsdfsdfring"}
+2025-11-14 11:02:20.466 +05:30 [ERR] Error User login id: 
+2025-11-14 11:02:20.466 +05:30 [ERR] Error Message Multiple errors occurred. See error details.
+2025-11-14 11:02:20.466 +05:30 [ERR] Error inner message: 
+2025-11-14 11:02:20.466 +05:30 [ERR] Error inner strack trace:    at SeasiaConnectSalary.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.Application\Common\Behaviors\ValidatorBehavior.cs:line 32
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPostProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPreProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at SeasiaConnectSalary.WebAPI.Controllers.UserController.Login(CheckLoginDataRequest request, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.WebAPI\Controllers\UserController.cs:line 45
+2025-11-14 11:02:42.330 +05:30 [ERR] Error API Url: POST /api/User/Login
+2025-11-14 11:02:42.330 +05:30 [ERR] Error API request: {"Email":"sdfsdf","Password":"stsdfsdfring"}
+2025-11-14 11:02:42.330 +05:30 [ERR] Error User login id: 
+2025-11-14 11:02:42.330 +05:30 [ERR] Error Message Multiple errors occurred. See error details.
+2025-11-14 11:02:42.330 +05:30 [ERR] Error inner message: 
+2025-11-14 11:02:42.331 +05:30 [ERR] Error inner strack trace:    at SeasiaConnectSalary.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.Application\Common\Behaviors\ValidatorBehavior.cs:line 32
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestExceptionActionProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPostProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at MediatR.Pipeline.RequestPreProcessorBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken)
+   at SeasiaConnectSalary.WebAPI.Controllers.UserController.Login(CheckLoginDataRequest request, CancellationToken cancellationToken) in D:\repos\seasiaconnectsalarybackend-master\seasiaconnectsalarybackend-master\SeasiaConnectSalary\SeasiaConnectSalary.WebAPI\Controllers\UserController.cs:line 45
